@@ -1,4 +1,3 @@
-# Named crawlers and preview agents. A match is an identity claim only.
 /(?:^|[\s(;,:])ABACHOBot(?=$|[\s\/;),:-])/i
 /(?:^|[\s(;,:])Accoona-AI-Agent(?=$|[\s\/;),:-])/i
 /(?:^|[\s(;,:])AddSugarSpiderBot(?=$|[\s\/;),:-])/i
