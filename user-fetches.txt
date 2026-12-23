@@ -1,0 +1,2 @@
+# User-initiated fetches. Keep separate from automatic crawling.
+/(?:^|[\s(;,:])ChatGPT-User(?=$|[\s\/;),:-])/i
