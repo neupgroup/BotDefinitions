@@ -1,0 +1,11 @@
+# Named crawlers and preview agents. A match is an identity claim only.
+
+Keep bots.txt free of comments and blank lines. Put maintenance notes here.
+Use one ECMAScript regular expression per line in /pattern/i format.
+Escape literal dots and match complete agent names to avoid substring matches.
+Test each rule against a valid User-Agent and a similar name that should fail.
+
+Apply the rules to the User-Agent header. Any match counts as bot traffic
+for analytics, even when the claimed identity fails verification.
+Track verification separately. Never grant access based on a match alone.
+An unmatched request may still be automated.
